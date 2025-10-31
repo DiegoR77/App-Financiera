@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegistroActivity">
+
+    <LinearLayout
+        android:id="@+id/registro"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="visible"
+        android:padding="20dp">
+
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="?attr/homeAsUpIndicator"
+            android:background="@android:color/transparent"
+            android:onClick="volverLogin"
+            tools:ignore="ContentDescription">
+        </ImageButton>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            app:srcCompat="@mipmap/registro">
+
+        </ImageView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Crear una cuenta"
+                android:textColor="@color/colo_principal"
+                android:textSize="25sp"
+                tools:ignore="HardcodedText">
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hola, crea una nueva cuenta"
+                tools:ignore="HardcodedText">
+            </TextView>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <EditText
+                android:id="@+id/et1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nombre"
+                android:inputType="text"
+                android:background="@drawable/edittext_redondo"
+                android:drawableStart="@drawable/ic_person"
+                android:maxLength="30"
+                android:layout_margin="5dp">
+            </EditText>
+            <EditText
+                android:id="@+id/et2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:drawableStart="@drawable/ic_email"
+                android:maxLength="40"
+                android:layout_margin="5dp"
+                android:background="@drawable/edittext_redondo">
+            </EditText>
+            <EditText
+                android:id="@+id/et3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Celular"
+                android:inputType="number"
+                android:drawableStart="@drawable/ic_phone"
+                android:maxLength="15"
+                android:layout_margin="5dp"
+                android:background="@drawable/edittext_redondo">
+            </EditText>
+            <EditText
+                android:id="@+id/et4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_tarjeta"
+                android:hint="Numero de documento"
+                android:inputType="number"
+                android:maxLength="11"
+                android:layout_margin="5dp"
+                android:background="@drawable/edittext_redondo">
+            </EditText>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <EditText
+                    android:id="@+id/et5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Contraseña"
+                    android:drawableStart="@drawable/ic_lock"
+                    android:inputType="textPassword"
+                    android:layout_margin="5dp"
+                    android:maxLength="20"
+                    android:background="@drawable/edittext_redondo">
+                </EditText>
+                <ImageButton
+                    android:id="@+id/btn_contraseña"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="15dp"
+                    android:layout_centerInParent="true"
+                    android:layout_alignParentEnd="true"
+                    android:src="@drawable/ic_eye"
+                    android:background="@android:color/transparent">
+                </ImageButton>
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <CheckBox
+                android:id="@+id/check"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:buttonTint="@color/colo_principal"
+                android:layout_weight="1">
+            </CheckBox>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:layout_weight="8">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:text="Al registrarte, confirmas que has leído y aceptas los"
+                    android:layout_weight="1">
+                </TextView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:textStyle="bold"
+                    android:onClick="termino"
+                    android:textColor="@color/colo_principal"
+                    android:text="Términos y Condiciones"
+                    android:layout_weight="1"
+                    tools:ignore="OnClick">
+                </TextView>
+            </LinearLayout>
+
+
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="5dp"
+            android:text="Crear cuenta"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/colo_principal"
+            android:onClick="crearCuenta"
+            app:cornerRadius="50dp">
+        </com.google.android.material.button.MaterialButton>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/terminos"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="?attr/homeAsUpIndicator"
+            android:layout_marginTop="5dp"
+            android:layout_marginStart="10dp"
+            android:background="@android:color/transparent"
+            android:onClick="volverRegistro"
+            tools:ignore="ContentDescription">
+        </ImageButton>
+        <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#FFFFFF"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:scrollbars="vertical"
+                android:scrollHorizontally="false"
+                android:singleLine="false"
+                android:ellipsize="none"
+                android:breakStrategy="simple"
+                android:inputType="textMultiLine"
+                android:focusable="false"
+                android:textIsSelectable="true"
+                android:text="@string/terminos_condiciones"/>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

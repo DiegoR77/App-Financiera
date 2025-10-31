@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Mi App Financiera</string>
+    <string name="terminos_condiciones">
+        <![CDATA[
+Última actualización: 8 de agosto de 2025\n\n
+
+Bienvenido/a a Financial. Al registrarte y usar nuestra aplicación, aceptas cumplir con los presentes Términos y Condiciones. Si no estás de acuerdo con alguno de ellos, por favor no utilices el servicio.\n\n
+
+1. Objeto del servicio\n\n
+La aplicación ofrece herramientas para gestión financiera personal que permiten visualizar, registrar y administrar gastos e ingresos. El uso de la app no sustituye asesoría financiera profesional.\n\n
+
+2. Registro y cuenta de usuario\n\n
+- Para utilizar todas las funciones, debes registrarte con datos verídicos y actualizados.\n
+- Eres responsable de mantener la confidencialidad de tu contraseña y de todas las actividades que ocurran en tu cuenta.\n
+- Notifícanos inmediatamente en caso de uso no autorizado de tu cuenta.\n\n
+
+3. Uso permitido\n\n
+Aceptas usar la aplicación solo para fines legales y personales.\n
+Está prohibido:\n\n
+- Usar la app para actividades fraudulentas o ilegales.\n
+- Acceder, modificar o manipular datos de otros usuarios.\n
+- Introducir virus, malware o cualquier código dañino.\n\n
+
+4. Privacidad y protección de datos\n\n
+- Respetamos tu privacidad.\n
+- La información que nos proporciones se usará únicamente para ofrecer el servicio, conforme a nuestra Política de Privacidad.\n
+- No compartiremos tus datos con terceros sin tu consentimiento, salvo obligación legal.\n
+
+5. Propiedad intelectual\n\n
+- Todo el contenido, diseño, logotipos y código de la app son propiedad de FINANZIAL.\n
+- No está permitido copiar, modificar, distribuir o explotar el contenido sin autorización previa.\n\n
+
+6. Limitación de responsabilidad\n\n
+- No garantizamos que la app funcione sin interrupciones o errores.\n
+- No nos hacemos responsables de pérdidas financieras derivadas del uso de la aplicación.\n
+- El usuario es el único responsable de las decisiones tomadas con base en la información proporcionada por la app.\n\n
+
+7. Modificaciones de los términos\n\n
+Nos reservamos el derecho de actualizar estos términos en cualquier momento. Te notificaremos a través de la aplicación o por correo electrónico.\n\n
+
+8. Contacto\n\n
+Si tienes dudas sobre estos Términos y Condiciones, contáctanos en: finanzial@gmail.com\n\n
+        ]]>
+    </string>
+
+</resources>
